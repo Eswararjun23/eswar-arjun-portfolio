@@ -1,0 +1,18 @@
+[project]
+name = "eswar-portfolio-api"
+version = "1.0.0"
+description = "FastAPI backend for Eswar Arjun's developer portfolio"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "httpx>=0.28.0",
+    "pydantic>=2.10.0",
+]
+
+[tool.fastapi]
+entrypoint = "app.main:app"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
