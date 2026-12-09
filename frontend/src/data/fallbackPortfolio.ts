@@ -55,7 +55,6 @@ export const FALLBACK_PORTFOLIO: PortfolioData = {
       updated_at: null,
     },
     {
-      id="cricket-scorer",
       id: "cricket-scorer",
       name: "cricket-scorer",
       title: "Cricket Scorer",
